@@ -1,3 +1,5 @@
+#include "Timer.hpp"
+
 // Implementations for TaskNode, TimingWheel, and Timer classes declared in Timer.hpp
 
 // TaskNode implementation - doubly linked list node (no STL containers)
